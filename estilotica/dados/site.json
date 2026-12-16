@@ -1,0 +1,68 @@
+{
+  "nome": "Estilótica Green",
+  "aviso": "",
+  "descricao": "Armações de grau e de sol, lentes com filtro de luz azul, antirreflexo e fotossensíveis, sobrelentes e consertos. Sofisticação com custo-benefício.",
+  "preco": "R$ 249,99",
+  "promocao": "Na compra da lente fotossensível ou blue com antirreflexo, ganhe a armação.",
+  "whatsapp": "5596991202858",
+  "telefone": "(96) 99120-2858",
+  "endereco": "Avenida FAB, 2892 C · Santa Rita",
+  "referencia": "Em frente aos Capuchinhos · Macapá, AP",
+  "horario": "Consulte pelo WhatsApp",
+  "instagram": "estilotica.green",
+  "foto_principal": "verde.jpg",
+  "servicos": [
+    {
+      "icone": "grau",
+      "titulo": "Óculos de grau",
+      "texto": "Armações modernas para todos os estilos, com a lente feita para a sua receita."
+    },
+    {
+      "icone": "sol",
+      "titulo": "Óculos de sol",
+      "texto": "Modelos da moda com proteção UV para o sol forte de Macapá."
+    },
+    {
+      "icone": "sobre",
+      "titulo": "Sobrelente",
+      "texto": "Clip de sol que encaixa por cima do óculos de grau: dois óculos em um."
+    },
+    {
+      "icone": "conserto",
+      "titulo": "Consertos",
+      "texto": "Quebrou ou ficou frouxo? A gente conserta e ajusta o seu óculos."
+    }
+  ],
+  "vitrine": [
+    {
+      "foto": "verde.jpg",
+      "titulo": "Armação verde e tartaruga",
+      "etiqueta": "Grau"
+    },
+    {
+      "foto": "vermelho.jpg",
+      "titulo": "Armação vermelha",
+      "etiqueta": "Grau"
+    },
+    {
+      "foto": "sobrelente.jpg",
+      "titulo": "Grau + sobrelente",
+      "etiqueta": "2 em 1"
+    },
+    {
+      "foto": "solar.jpg",
+      "titulo": "Óculos de sol",
+      "etiqueta": "Proteção UV"
+    },
+    {
+      "foto": "promo-lente.jpg",
+      "titulo": "Lente foto ou blue",
+      "etiqueta": "Promoção"
+    },
+    {
+      "foto": "reinauguracao.jpg",
+      "titulo": "Novo endereço",
+      "etiqueta": "Av. FAB, 2892 C"
+    }
+  ]
+}
